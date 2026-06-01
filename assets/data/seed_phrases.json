@@ -1,0 +1,26 @@
+[
+  {
+    "id": "p1",
+    "phrase_kinyarwanda": "Ndashaka kujya kwa muganga ejo.",
+    "phrase_english": "I want to go to the doctor tomorrow.",
+    "tokens": ["Ndashaka", "Kujya", "KwaMuganga", "Ejo"],
+    "category": "hospital",
+    "offline_available": true
+  },
+  {
+    "id": "p2",
+    "phrase_kinyarwanda": "Muraho neza",
+    "phrase_english": "Hello, how are you (fine greeting)",
+    "tokens": ["Muraho", "Neza"],
+    "category": "general",
+    "offline_available": true
+  },
+  {
+    "id": "p3",
+    "phrase_kinyarwanda": "Ndashaka amazi",
+    "phrase_english": "I want water",
+    "tokens": ["Ndashaka", "Amazi"],
+    "category": "general",
+    "offline_available": true
+  }
+]

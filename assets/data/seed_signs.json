@@ -1,0 +1,17 @@
+[
+  {"id": "1", "word_kinyarwanda": "Muraho", "word_english": "Hello", "animation_name": "Muraho", "category": "general"},
+  {"id": "2", "word_kinyarwanda": "Neza", "word_english": "Fine / well", "animation_name": "Neza", "category": "general"},
+  {"id": "3", "word_kinyarwanda": "Amazi", "word_english": "Water", "animation_name": "Amazi", "category": "general"},
+  {"id": "4", "word_kinyarwanda": "Ndashaka", "word_english": "I want", "animation_name": "Ndashaka", "category": "general"},
+  {"id": "5", "word_kinyarwanda": "Mfasha", "word_english": "Help me", "animation_name": "Mfasha", "category": "general"},
+  {"id": "6", "word_kinyarwanda": "Muganga", "word_english": "Doctor", "animation_name": "Muganga", "category": "hospital"},
+  {"id": "7", "word_kinyarwanda": "Kujya", "word_english": "To go", "animation_name": "Kujya", "category": "general"},
+  {"id": "8", "word_kinyarwanda": "Ejo", "word_english": "Tomorrow", "animation_name": "Ejo", "category": "general"},
+  {"id": "9", "word_kinyarwanda": "Ndarembye", "word_english": "I am sick", "animation_name": "Ndarembye", "category": "hospital"},
+  {"id": "10", "word_kinyarwanda": "Ambulance", "word_english": "Ambulance", "animation_name": "Ambulance", "category": "hospital"},
+  {"id": "11", "word_kinyarwanda": "Police", "word_english": "Police", "animation_name": "Police", "category": "police"},
+  {"id": "12", "word_kinyarwanda": "Ndababara", "word_english": "I am in pain", "animation_name": "Ndababara", "category": "hospital"},
+  {"id": "13", "word_kinyarwanda": "Kaga", "word_english": "Danger / emergency", "animation_name": "Kaga", "category": "general"},
+  {"id": "14", "word_kinyarwanda": "Hamagara", "word_english": "Call", "animation_name": "Hamagara", "category": "general"},
+  {"id": "15", "word_kinyarwanda": "Kwa", "word_english": "To (place)", "animation_name": "Kwa", "category": "general"}
+]
